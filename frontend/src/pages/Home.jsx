@@ -6,7 +6,7 @@ const Home = () => {
   return (
     <div className="container-fluid">
       <div className="row">
-        <div className="col-12">
+        <div className="col-12p-0">
           <Header />
         </div>
       </div>
@@ -38,7 +38,7 @@ const Home = () => {
         </div>
       </div>
 
-      <div className="row gy-2 d-flex justify-content-between">
+      <div className="row gy-2">
         <div className="col-4">
           <CategoryCard
             title={"AI Chat Assistant"}
@@ -66,7 +66,18 @@ const Home = () => {
             action={"/postpartum-care"}
           />
         </div>
-        <div className="col-4">
+      
+        {/* <div className="col-4">
+          <CategoryCard
+            title={"AI Chat Assistant"}
+            description={
+              "Lorem Ipsum is a placeholder text used in design and publishing to visualize layouts without distracting from the content."
+            }
+          />
+        </div> */}
+      </div>
+      <div className="row  d-flex justify-content-center gy-2">
+          <div className="col-4">
           <CategoryCard
             title={"Risk Prediction"}
             description={
@@ -84,14 +95,6 @@ const Home = () => {
             action={"/mental-health-assessment"}
           />
         </div>
-        {/* <div className="col-4">
-          <CategoryCard
-            title={"AI Chat Assistant"}
-            description={
-              "Lorem Ipsum is a placeholder text used in design and publishing to visualize layouts without distracting from the content."
-            }
-          />
-        </div> */}
       </div>
     </div>
   );
