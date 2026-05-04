@@ -1,0 +1,143 @@
+.postpartum-container {
+  padding: 20px 0;
+}
+
+.postpartum-container .card {
+  border: none;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+}
+
+.postpartum-container .card-header {
+  border-radius: 8px 8px 0 0;
+  padding: 1.5rem;
+  border: none;
+}
+
+.postpartum-container .card-header h3 {
+  margin: 0;
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.postpartum-container .card-body {
+  padding: 2rem;
+}
+
+.form-section {
+  background-color: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 6px;
+  margin-bottom: 1.5rem;
+  max-height: 500px;
+  overflow-y: auto;
+}
+
+.form-section .mb-3:last-child {
+  margin-bottom: 0 !important;
+}
+
+.postpartum-container .form-label {
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 0.5rem;
+}
+
+.postpartum-container .form-control,
+.postpartum-container .form-select {
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 0.75rem;
+  font-size: 0.95rem;
+}
+
+.postpartum-container .form-control:focus,
+.postpartum-container .form-select:focus {
+  border-color: #17a2b8;
+  box-shadow: 0 0 0 0.2rem rgba(23, 162, 184, 0.25);
+}
+
+.postpartum-container .btn-info {
+  background: linear-gradient(135deg, #17a2b8 0%, #138496 100%);
+  border: none;
+  padding: 12px 24px;
+  font-weight: 600;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.postpartum-container .btn-info:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(23, 162, 184, 0.4);
+}
+
+.postpartum-container .btn-info:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.postpartum-container .alert {
+  border: none;
+  border-radius: 6px;
+  margin-top: 1.5rem;
+}
+
+.postpartum-container .alert-success {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.postpartum-container .alert-danger {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+.postpartum-container .alert-warning {
+  background-color: #fff3cd;
+  color: #856404;
+}
+
+.result-details {
+  background-color: rgba(255, 255, 255, 0.3);
+  padding: 1rem;
+  border-radius: 4px;
+  margin-top: 1rem;
+}
+
+.result-details p {
+  margin-bottom: 0.5rem;
+  font-size: 1rem;
+}
+
+/* Scrollbar styling for form section */
+.form-section::-webkit-scrollbar {
+  width: 6px;
+}
+
+.form-section::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+.form-section::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 3px;
+}
+
+.form-section::-webkit-scrollbar-thumb:hover {
+  background: #999;
+}
+
+@media (max-width: 768px) {
+  .postpartum-container .card-body {
+    padding: 1.5rem;
+  }
+
+  .form-section {
+    padding: 1rem;
+  }
+
+  .postpartum-container .btn-info {
+    padding: 10px 20px;
+    font-size: 0.95rem;
+  }
+}

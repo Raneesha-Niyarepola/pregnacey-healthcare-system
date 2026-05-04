@@ -1,0 +1,97 @@
+.risk-prediction-container {
+  padding: 20px 0;
+}
+
+.risk-prediction-container .card {
+  border: none;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+}
+
+.risk-prediction-container .card-header {
+  border-radius: 8px 8px 0 0;
+  padding: 1.5rem;
+  border: none;
+}
+
+.risk-prediction-container .card-header h3 {
+  margin: 0;
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.risk-prediction-container .card-body {
+  padding: 2rem;
+}
+
+.risk-prediction-container .form-label {
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 0.5rem;
+}
+
+.risk-prediction-container .form-control,
+.risk-prediction-container .form-select {
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 0.75rem;
+  font-size: 0.95rem;
+}
+
+.risk-prediction-container .form-control:focus,
+.risk-prediction-container .form-select:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
+}
+
+.risk-prediction-container .btn-primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border: none;
+  padding: 12px 24px;
+  font-weight: 600;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.risk-prediction-container .btn-primary:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
+
+.risk-prediction-container .btn-primary:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.risk-prediction-container .alert {
+  border: none;
+  border-radius: 6px;
+  margin-top: 1.5rem;
+  padding: 1.5rem;
+}
+
+.risk-prediction-container .alert-success {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.risk-prediction-container .alert-warning {
+  background-color: #fff3cd;
+  color: #856404;
+}
+
+.risk-prediction-container .alert-danger {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+@media (max-width: 768px) {
+  .risk-prediction-container .card-body {
+    padding: 1.5rem;
+  }
+
+  .risk-prediction-container .btn-primary {
+    padding: 10px 20px;
+    font-size: 0.95rem;
+  }
+}
