@@ -75,9 +75,9 @@ def _load_resources():
     global _INDEX, _DOCSTORE, _INDEX_TO_DOCSTORE_ID
 
     if _INDEX is None or _DOCSTORE is None or _INDEX_TO_DOCSTORE_ID is None:
-        _INDEX = faiss.read_index("../vectorstore/index.faiss")
+        _INDEX = faiss.read_index("./vectorstore/index.faiss")
 
-        with open("../vectorstore/index.pkl", "rb") as f:
+        with open("./vectorstore/index.pkl", "rb") as f:
             _DOCSTORE, _INDEX_TO_DOCSTORE_ID = pickle.load(f)
 
     return _INDEX, _DOCSTORE, _INDEX_TO_DOCSTORE_ID
